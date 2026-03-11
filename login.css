@@ -1,0 +1,65 @@
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;   
+    align-items:center;       
+    background-image: url(starboy.png);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+
+.login-box{
+    background: rgba(255, 255, 255,0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color:white;
+    max-width:300px;        
+    padding:30px;
+    border-radius:10px;
+    border: 1px solid rgba(255, 255, 255,0.18);
+    text-align:center;
+    box-shadow:0 4px 30px rgba(0,0,0,0.1);
+}
+
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:6px;
+}
+a{
+    color: rgb(207, 189, 75);
+    float: left;
+    font-weight: 400;
+}
+.Sign{
+    color: rgb(207, 189, 75);
+    float: right;
+    font-weight: 400;
+}
+#button{
+    background-color: rgba(255, 255, 255,0.18);
+    border:none;
+    border-radius: 8px;
+    float: center;
+    margin-bottom: 14px;
+    padding: 10px;
+
+}
+#button:hover{
+    background-color: rgba(255, 255, 255,0.30);
+
+}
+#button:active{
+    background-color: rgba(255, 255, 255,0.40);
+
+
+}
+
